@@ -1,2 +1,2 @@
 # TwilioTesting
-This exists to satisfy Twilio's ridiculous requirements.
+This exists to satisfy Twilio's registration requirements.
